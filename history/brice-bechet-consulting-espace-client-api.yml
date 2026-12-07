@@ -1,7 +1,7 @@
 url: https://espace.bricebechet.pro/api/webinaires/catalogue.php
-status: up
-code: 200
-responseTime: 388
-lastUpdated: 2026-12-07T03:53:03.074Z
+status: down
+code: 404
+responseTime: 503
+lastUpdated: 2026-12-07T22:46:43.232Z
 startTime: 2026-10-12T21:15:15.609Z
 generator: Upptime <https://github.com/upptime/upptime>
